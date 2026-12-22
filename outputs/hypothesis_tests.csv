@@ -1,0 +1,14 @@
+id,hypothesis,test,value_a,value_b,p,effect_name,effect,effect_overall_sd,decision
+1,Age is the same for defaulters and non-defaulters,Mann-Whitney U,36.55953866387887,44.40996216115626,0.0,Cohen d (pooled SD),-0.5312314301797376,-0.5237016786501257,reject H0
+2,Interest rate is the same for defaulters and non-defaulters,Mann-Whitney U,15.896226688699288,13.176993717156858,0.0,Cohen d (pooled SD),0.4133184807784396,0.40974252998661775,reject H0
+3,Income is the same for defaulters and non-defaulters,Mann-Whitney U,71844.72265875291,83899.16599466534,0.0,Cohen d (pooled SD),-0.31091216683184786,-0.3093816977207634,reject H0
+4,Months employed is the same for defaulters and non-defaulters,Mann-Whitney U,50.23545678346204,60.76472125975879,0.0,Cohen d (pooled SD),-0.30538360756360705,-0.3039329823547629,reject H0
+5,Loan amount is the same for defaulters and non-defaulters,Mann-Whitney U,144515.31146932856,125353.65601655339,0.0,Cohen d (pooled SD),0.27151022152048704,0.27048933440190126,reject H0
+6,Credit score is the same for defaulters and non-defaulters,Mann-Whitney U,559.2861430546657,576.2322702420091,8.387877906186378e-67,Cohen d (pooled SD),-0.10670598545869361,-0.10664389451602747,reject H0
+7,Loan term is the same for defaulters and non-defaulters,Mann-Whitney U,36.05139446261761,36.02254379824009,0.7828104999111065,Cohen d (pooled SD),0.0017001621222237813,0.0017001651991517955,fail to reject H0
+8,Default is independent of employment type,Chi-square,,,1.7066378020433154e-114,Cramer V,0.045547864909404365,,reject H0
+10a,Default is independent of education,Chi-square,,,3.9404864175508716e-46,Cramer V,0.028950813233136433,,reject H0
+10b,Default is independent of marital status,Chi-square,,,3.105504830442356e-44,Cramer V,0.028011822282006046,,reject H0
+10c,Default is independent of loan purpose,Chi-square,,,1.0767865809403042e-26,Cramer V,0.022383499739400514,,reject H0
+9,Default is independent of co-signer,Chi-square (two-proportion z p=6.29e-87),0.12866051423468028,0.10360138135175136,6.285317876105899e-87,Cramer V,0.03910861783844899,,reject H0
+11,Interest rate is equal across loan purposes,One-way ANOVA,13.467196719376918,13.526930546347932,0.5501995550248043,eta squared,1.1927980845062747e-05,,fail to reject H0
